@@ -1,2 +1,3 @@
 # gen-visuals
-path finder algorithms, random walks
+generative visualizations, algorithmic and stochaistic processes 
+
